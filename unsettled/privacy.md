@@ -13,7 +13,7 @@ description: Unsettled collects no personal data. Boards and games stay on your 
 
 Effective November 27, 2026.
 
-Unsettled is a board game companion app for iPhone, iPad and the web. It does not collect, sell or share any personal data. There is no account, no advertising, no analytics and no tracking.
+Unsettled is a board game companion app for iPhone, iPad and the web. It does not collect, sell or share any personal data. There is no account, and the app contains no advertising, analytics or tracking code.
 
 ## What stays on your device
 
@@ -23,7 +23,7 @@ Deleting the app (or clearing the site's data in your browser) deletes everythin
 
 ## Network requests
 
-The iPhone and iPad app checks `akshath.me` for app updates and downloads them from there. These requests carry no information about you or your games. The website and these update files are hosted by GitHub Pages behind Cloudflare, which may log IP addresses to run their services, under their own privacy policies. I do not receive or use those logs.
+The iPhone and iPad app checks `akshath.me` for app updates and downloads them from there. These requests contain no account details and none of your boards or games. The website and these update files are hosted by GitHub Pages behind Cloudflare, which may log requests (including IP addresses) to run their services, under their own privacy policies.
 
 ## Children
 
